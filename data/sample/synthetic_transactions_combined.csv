@@ -1,0 +1,641 @@
+date,description,category,amount,transaction_type,payment_method,financial_stage,notes
+2026-01-01,Monthly Net Salary Credit,Salary,58000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-01-02,Concert / Live Event,Entertainment,918.7,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-01-02,Monthly Pocket Money Allowance,Pocket Money,8139.43,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-01-03,Online Food Delivery Order,Food,298.71,Expense,UPI,Student,Synthetic daily student meal
+2026-01-03,Dairy & Bakery Refill,Groceries,1007.79,Expense,UPI,Working Professional,Synthetic household groceries
+2026-01-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-01-05,Prepaid Mobile Data Recharge,Mobile Recharge,299.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-01-05,Team Lunch Outing,Food,241.39,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-01-05,Bakery & Breakfast Roll,Food,209.93,Expense,Cash,Student,Synthetic daily student meal
+2026-01-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-01-06,Semester Even Tuition & Exam Fee,College Fees,14000.0,Expense,Net Banking,Student,Synthetic university semester fee
+2026-01-06,Reference Book Purchase,Stationery,354.48,Expense,Cash,Student,Synthetic study material
+2026-01-06,Team Lunch Outing,Food,229.75,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-01-07,Weekend Sports Turf,Entertainment,1391.05,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-01-08,Electricity Utility Bill,Utilities,1197.89,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-01-08,Train Ticket Home Visit,Travel,62.56,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-01-09,Annual Lab Blood Test,Healthcare,1518.0,Expense,UPI,Working Professional,Synthetic healthcare visit
+2026-01-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,3575.03,Income,UPI,Student,Synthetic part-time student earnings
+2026-01-10,Monthly Mutual Fund SIP Transfer,Savings,10000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-01-11,Weekend Cafe Hangout,Entertainment,305.84,Expense,UPI,Student,Synthetic campus entertainment
+2026-01-11,Petrol / Fuel Refill,Transport,1705.68,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-01-11,Petrol / Fuel Refill,Transport,1404.49,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-01-12,Online Food Delivery Order,Food,231.02,Expense,UPI,Student,Synthetic daily student meal
+2026-01-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-01-13,Train Ticket Home Visit,Travel,197.97,Expense,UPI,Student,Synthetic student commute/travel
+2026-01-13,Backpack / Footwear Purchase,Shopping,538.5,Expense,Credit Card,Student,Synthetic student shopping
+2026-01-13,Local Bus / Metro Pass,Travel,143.48,Expense,UPI,Student,Synthetic student commute/travel
+2026-01-14,Campus Tea & Snacks,Food,134.65,Expense,UPI,Student,Synthetic daily student meal
+2026-01-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-01-14,Online Food Delivery Order,Food,111.88,Expense,UPI,Student,Synthetic daily student meal
+2026-01-15,Online Retail Order,Shopping,2377.51,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-01-15,Merit Scholarship Credit,Scholarship,10000.0,Income,Bank Transfer,Student,Synthetic semester scholarship
+2026-01-18,Online Grocery Delivery,Groceries,872.59,Expense,UPI,Working Professional,Synthetic household groceries
+2026-01-18,Bakery & Breakfast Roll,Food,291.58,Expense,UPI,Student,Synthetic daily student meal
+2026-01-18,Weekend Pizza with Friends,Food,251.3,Expense,UPI,Student,Synthetic daily student meal
+2026-01-19,Coffee Shop & Work Snacks,Food,269.06,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-01-20,Petrol / Fuel Refill,Transport,1759.67,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-01-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-01-22,Online Grocery Delivery,Groceries,1623.93,Expense,UPI,Working Professional,Synthetic household groceries
+2026-01-23,Notebooks & Lab Records,Stationery,522.03,Expense,UPI,Student,Synthetic study material
+2026-01-23,Bowling / Arcade Outing,Entertainment,501.77,Expense,Cash,Student,Synthetic campus entertainment
+2026-01-24,Coffee Shop & Work Snacks,Food,1316.12,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-01-25,Team Lunch Outing,Food,914.17,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-01-25,Cab Ride from Airport / Station,Transport,248.53,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-01-25,Electronics Accessory,Shopping,2482.31,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-01-25,Petrol / Fuel Refill,Transport,1151.57,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-01-25,College Canteen Lunch,Food,341.17,Expense,UPI,Student,Synthetic daily student meal
+2026-01-25,Cinema Movie Ticket,Entertainment,287.65,Expense,UPI,Student,Synthetic campus entertainment
+2026-01-27,Petrol / Fuel Refill,Transport,1642.21,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-01-28,Dairy & Bakery Refill,Groceries,978.81,Expense,UPI,Working Professional,Synthetic household groceries
+2026-01-28,Office Lunch Bowl,Food,396.44,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-01-28,Train Ticket Home Visit,Travel,157.06,Expense,UPI,Student,Synthetic student commute/travel
+2026-01-28,Juice Center & Cold Coffee,Food,71.23,Expense,UPI,Student,Synthetic daily student meal
+2026-02-01,College Canteen Lunch,Food,464.9,Expense,UPI,Student,Synthetic daily student meal
+2026-02-01,Monthly Net Salary Credit,Salary,58000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-02-02,Monthly Pocket Money Allowance,Pocket Money,8442.91,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-02-03,Online Food Delivery Order,Food,143.11,Expense,Debit Card,Student,Synthetic daily student meal
+2026-02-03,Office Lunch Bowl,Food,319.94,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-02-03,Juice Center & Cold Coffee,Food,213.6,Expense,UPI,Student,Synthetic daily student meal
+2026-02-03,Dairy & Bakery Refill,Groceries,1796.52,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-02-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-02-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-02-05,Supermarket Monthly Staples,Groceries,872.93,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-02-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-02-06,Local Bus / Metro Pass,Travel,137.6,Expense,Cash,Student,Synthetic student commute/travel
+2026-02-08,Electricity Utility Bill,Utilities,1122.65,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-02-09,Weekend Pizza with Friends,Food,211.93,Expense,Cash,Student,Synthetic daily student meal
+2026-02-09,Bakery & Breakfast Roll,Food,96.53,Expense,UPI,Student,Synthetic daily student meal
+2026-02-10,Monthly Mutual Fund SIP Transfer,Savings,10000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-02-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,6129.1,Income,UPI,Student,Synthetic part-time student earnings
+2026-02-11,Local Bus / Metro Pass,Travel,181.82,Expense,UPI,Student,Synthetic student commute/travel
+2026-02-12,Train Ticket Home Visit,Travel,73.46,Expense,UPI,Student,Synthetic student commute/travel
+2026-02-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-02-13,Petrol / Fuel Refill,Transport,1156.58,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-02-13,Campus Tea & Snacks,Food,138.78,Expense,UPI,Student,Synthetic daily student meal
+2026-02-13,Concert / Live Event,Entertainment,1316.5,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-02-13,Cab Ride from Airport / Station,Transport,365.56,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-02-13,Supermarket Monthly Staples,Groceries,1291.12,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-02-13,Office Lunch Bowl,Food,474.23,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-02-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-02-14,Bowling / Arcade Outing,Entertainment,616.59,Expense,Cash,Student,Synthetic campus entertainment
+2026-02-16,Analytics Freelance Consulting,Freelance Income,9232.21,Income,Bank Transfer,Working Professional,Synthetic freelance income
+2026-02-16,Petrol / Fuel Refill,Transport,1599.06,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-02-17,Online Food Delivery Order,Food,117.77,Expense,Cash,Student,Synthetic daily student meal
+2026-02-17,Supermarket Monthly Staples,Groceries,1734.59,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-02-18,Cab Ride from Airport / Station,Transport,505.23,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-02-18,Cloud Storage Plan (100 GB),Subscriptions,130.0,Expense,Debit Card,Student,Synthetic recurring cloud backup
+2026-02-18,Online Accessories Order,Shopping,1328.64,Expense,UPI,Student,Synthetic student shopping
+2026-02-18,Bowling / Arcade Outing,Entertainment,304.58,Expense,Cash,Student,Synthetic campus entertainment
+2026-02-19,Notebooks & Lab Records,Stationery,176.53,Expense,UPI,Student,Synthetic study material
+2026-02-20,Online Data Analytics Certification,Education,3023.73,Expense,Credit Card,Working Professional,Synthetic upskilling investment
+2026-02-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-02-20,Cab Ride from Airport / Station,Transport,327.51,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-02-20,Auto Rickshaw to Campus,Travel,160.43,Expense,UPI,Student,Synthetic student commute/travel
+2026-02-21,Bakery & Breakfast Roll,Food,277.59,Expense,UPI,Student,Synthetic daily student meal
+2026-02-21,Bakery & Breakfast Roll,Food,399.72,Expense,UPI,Student,Synthetic daily student meal
+2026-02-21,Weekend Dinner Restaurant,Food,1091.77,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-02-23,Electronics Accessory,Shopping,973.62,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-02-24,Intercity Train Ticket,Travel,652.6,Expense,Cash,Student,Synthetic student commute/travel
+2026-02-25,Local Bus / Metro Pass,Travel,144.0,Expense,UPI,Student,Synthetic student commute/travel
+2026-02-25,Online Grocery Delivery,Groceries,1262.88,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-02-26,Petrol / Fuel Refill,Transport,481.66,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-02-26,Workwear / Formal Apparel,Shopping,1295.2,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-02-26,Team Lunch Outing,Food,357.47,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-02-27,Office Lunch Bowl,Food,401.16,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-03-01,Monthly Net Salary Credit,Salary,58000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-03-01,Fresh Fruits & Vegetables,Groceries,1246.05,Expense,UPI,Working Professional,Synthetic household groceries
+2026-03-02,College Canteen Lunch,Food,233.33,Expense,UPI,Student,Synthetic daily student meal
+2026-03-02,Monthly Pocket Money Allowance,Pocket Money,8189.87,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-03-02,Notebooks & Lab Records,Stationery,613.66,Expense,UPI,Student,Synthetic study material
+2026-03-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-03-03,Auto Rickshaw to Campus,Travel,192.94,Expense,UPI,Student,Synthetic student commute/travel
+2026-03-04,Weekend Pizza with Friends,Food,88.42,Expense,UPI,Student,Synthetic daily student meal
+2026-03-04,Home Organizer & Kitchen Items,Shopping,1735.15,Expense,UPI,Working Professional,Synthetic lifestyle shopping
+2026-03-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-03-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-03-07,Cab Ride from Airport / Station,Transport,197.15,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-03-07,Petrol / Fuel Refill,Transport,1797.99,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-03-08,Juice Center & Cold Coffee,Food,502.46,Expense,UPI,Student,Synthetic daily student meal
+2026-03-08,Electricity Utility Bill,Utilities,1129.88,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-03-08,Mess / Tiffin Meal,Food,300.89,Expense,UPI,Student,Synthetic daily student meal
+2026-03-08,Auto Rickshaw to Campus,Travel,197.18,Expense,UPI,Student,Synthetic student commute/travel
+2026-03-09,Weekend Sports Turf,Entertainment,1013.62,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-03-09,App Cab Ride to Office,Transport,346.64,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-03-09,Campus Tea & Snacks,Food,197.11,Expense,UPI,Student,Synthetic daily student meal
+2026-03-09,Shared Cab to Exam Center,Travel,124.61,Expense,UPI,Student,Synthetic student commute/travel
+2026-03-10,Office Lunch Bowl,Food,381.14,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-03-10,Monthly Mutual Fund SIP Transfer,Savings,10000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-03-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,5638.85,Income,UPI,Student,Synthetic part-time student earnings
+2026-03-11,Dairy & Bakery Refill,Groceries,1149.23,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-03-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-03-13,Local Bus / Metro Pass,Travel,90.27,Expense,UPI,Student,Synthetic student commute/travel
+2026-03-13,Dental Checkup,Healthcare,1088.74,Expense,Credit Card,Working Professional,Synthetic healthcare visit
+2026-03-14,Bakery & Breakfast Roll,Food,388.13,Expense,UPI,Student,Synthetic daily student meal
+2026-03-14,"Pens, Highlighters & Folders",Stationery,222.17,Expense,UPI,Student,Synthetic study material
+2026-03-14,Coffee Shop & Work Snacks,Food,1326.66,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-03-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-03-14,Petrol / Fuel Refill,Transport,1665.94,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-03-16,Office Lunch Bowl,Food,458.01,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-03-16,Team Lunch Outing,Food,472.4,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-03-17,Weekend Dinner Restaurant,Food,518.85,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-03-18,Campus Tea & Snacks,Food,113.72,Expense,UPI,Student,Synthetic daily student meal
+2026-03-19,Pharmacy & General Consultation,Healthcare,397.73,Expense,UPI,Student,Synthetic medical expense
+2026-03-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-03-20,Supermarket Monthly Staples,Groceries,920.1,Expense,UPI,Working Professional,Synthetic household groceries
+2026-03-21,Petrol / Fuel Refill,Transport,320.76,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-03-21,College Canteen Lunch,Food,574.3,Expense,UPI,Student,Synthetic daily student meal
+2026-03-21,Online Food Delivery Order,Food,354.43,Expense,UPI,Student,Synthetic daily student meal
+2026-03-22,Bowling / Arcade Outing,Entertainment,369.77,Expense,Cash,Student,Synthetic campus entertainment
+2026-03-23,Campus Tea & Snacks,Food,189.91,Expense,UPI,Student,Synthetic daily student meal
+2026-03-23,Office Lunch Bowl,Food,505.44,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-03-24,Online Food Delivery Order,Food,247.75,Expense,UPI,Student,Synthetic daily student meal
+2026-03-25,Workwear / Formal Apparel,Shopping,2019.57,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-03-26,Intercity Train Ticket,Travel,962.34,Expense,Cash,Student,Synthetic student commute/travel
+2026-03-27,Quarterly Performance Bonus,Bonus / Reimbursement,13566.37,Income,Bank Transfer,Working Professional,Synthetic corporate bonus
+2026-03-28,Online Grocery Delivery,Groceries,1359.68,Expense,UPI,Working Professional,Synthetic household groceries
+2026-03-28,Local Bus / Metro Pass,Travel,128.12,Expense,UPI,Student,Synthetic student commute/travel
+2026-03-28,Online Accessories Order,Shopping,867.76,Expense,UPI,Student,Synthetic student shopping
+2026-03-28,Online Accessories Order,Shopping,872.59,Expense,UPI,Student,Synthetic student shopping
+2026-04-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-04-02,Cab Ride from Airport / Station,Transport,517.55,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-04-02,Monthly Pocket Money Allowance,Pocket Money,8094.52,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-04-02,Electronics Accessory,Shopping,1304.54,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-04-02,Backpack / Footwear Purchase,Shopping,796.89,Expense,UPI,Student,Synthetic student shopping
+2026-04-03,Supermarket Monthly Staples,Groceries,1007.55,Expense,UPI,Working Professional,Synthetic household groceries
+2026-04-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-04-03,Mess / Tiffin Meal,Food,237.06,Expense,UPI,Student,Synthetic daily student meal
+2026-04-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-04-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-04-05,College Canteen Lunch,Food,315.21,Expense,Cash,Student,Synthetic daily student meal
+2026-04-06,Fresh Fruits & Vegetables,Groceries,784.76,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-04-07,Mess / Tiffin Meal,Food,197.25,Expense,UPI,Student,Synthetic daily student meal
+2026-04-07,Campus Tea & Snacks,Food,166.12,Expense,Debit Card,Student,Synthetic daily student meal
+2026-04-07,Supermarket Monthly Staples,Groceries,823.03,Expense,UPI,Working Professional,Synthetic household groceries
+2026-04-08,Electricity Utility Bill,Utilities,2853.68,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-04-09,Auto Rickshaw to Campus,Travel,76.59,Expense,Cash,Student,Synthetic student commute/travel
+2026-04-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,5358.14,Income,UPI,Student,Synthetic part-time student earnings
+2026-04-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-04-11,Office Metro Card Recharge,Transport,231.63,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-04-11,College Canteen Lunch,Food,554.45,Expense,UPI,Student,Synthetic daily student meal
+2026-04-12,Coffee Shop & Work Snacks,Food,1114.45,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-04-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-04-12,Concert / Live Event,Entertainment,931.09,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-04-12,Bowling / Arcade Outing,Entertainment,500.57,Expense,UPI,Student,Synthetic campus entertainment
+2026-04-13,Bakery & Breakfast Roll,Food,94.87,Expense,UPI,Student,Synthetic daily student meal
+2026-04-14,Petrol / Fuel Refill,Transport,1687.64,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-04-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-04-14,Train Ticket Home Visit,Travel,70.23,Expense,UPI,Student,Synthetic student commute/travel
+2026-04-15,Office Metro Card Recharge,Transport,215.3,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-04-15,Bakery & Breakfast Roll,Food,228.41,Expense,UPI,Student,Synthetic daily student meal
+2026-04-16,Dairy & Bakery Refill,Groceries,1801.88,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-04-16,Train Ticket Home Visit,Travel,98.56,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-04-18,Bakery & Breakfast Roll,Food,327.78,Expense,UPI,Student,Synthetic daily student meal
+2026-04-18,Cloud Storage Plan (100 GB),Subscriptions,130.0,Expense,Debit Card,Student,Synthetic recurring cloud backup
+2026-04-18,Analytics Freelance Consulting,Freelance Income,11187.29,Income,Bank Transfer,Working Professional,Synthetic freelance income
+2026-04-18,Notebooks & Lab Records,Stationery,193.84,Expense,Cash,Student,Synthetic study material
+2026-04-18,Weekend Dinner Restaurant,Food,1405.38,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-04-19,Mess / Tiffin Meal,Food,423.48,Expense,Debit Card,Student,Synthetic daily student meal
+2026-04-20,College Canteen Lunch,Food,259.71,Expense,UPI,Student,Synthetic daily student meal
+2026-04-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-04-20,Supermarket Monthly Staples,Groceries,1520.35,Expense,UPI,Working Professional,Synthetic household groceries
+2026-04-20,Electronics Accessory,Shopping,1132.4,Expense,UPI,Working Professional,Synthetic lifestyle shopping
+2026-04-23,Train Ticket Home Visit,Travel,154.8,Expense,UPI,Student,Synthetic student commute/travel
+2026-04-23,Project Printing & Binding,Stationery,480.09,Expense,Cash,Student,Synthetic study material
+2026-04-24,App Cab Ride to Office,Transport,353.7,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-04-26,College Canteen Lunch,Food,455.43,Expense,UPI,Student,Synthetic daily student meal
+2026-04-27,Weekend Dinner Restaurant,Food,300.68,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-04-27,Online Dinner Delivery,Food,247.8,Expense,Debit Card,Working Professional,Synthetic dining out / work meals
+2026-04-28,Weekend Dinner Restaurant,Food,258.58,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-04-28,Weekend Dinner Restaurant,Food,362.4,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-05-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-05-02,Monthly Pocket Money Allowance,Pocket Money,7853.68,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-05-02,Coffee Shop & Work Snacks,Food,935.3,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-05-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-05-03,App Cab Ride to Office,Transport,427.68,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-05-03,Dairy & Bakery Refill,Groceries,1776.76,Expense,UPI,Working Professional,Synthetic household groceries
+2026-05-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-05-05,Petrol / Fuel Refill,Transport,1762.72,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-05-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-05-06,Intercity Train Ticket,Travel,1426.32,Expense,UPI,Student,Synthetic student commute/travel
+2026-05-06,Coffee Shop & Work Snacks,Food,500.68,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-05-07,Mess / Tiffin Meal,Food,145.71,Expense,Cash,Student,Synthetic daily student meal
+2026-05-08,Electricity Utility Bill,Utilities,2296.43,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-05-09,Bakery & Breakfast Roll,Food,277.31,Expense,UPI,Student,Synthetic daily student meal
+2026-05-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-05-10,Bowling / Arcade Outing,Entertainment,270.16,Expense,UPI,Student,Synthetic campus entertainment
+2026-05-10,Earphones / USB Drive,Shopping,671.31,Expense,UPI,Student,Synthetic student shopping
+2026-05-11,Petrol / Fuel Refill,Transport,1481.79,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-05-12,"Pens, Highlighters & Folders",Stationery,166.18,Expense,Cash,Student,Synthetic study material
+2026-05-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-05-12,Petrol / Fuel Refill,Transport,1763.2,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-05-13,Bowling / Arcade Outing,Entertainment,469.29,Expense,UPI,Student,Synthetic campus entertainment
+2026-05-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-05-15,Supermarket Monthly Staples,Groceries,1860.46,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-05-17,Local Bus / Metro Pass,Travel,127.0,Expense,UPI,Student,Synthetic student commute/travel
+2026-05-18,Cinema Movie Ticket,Entertainment,322.82,Expense,UPI,Student,Synthetic campus entertainment
+2026-05-19,Weekend Dinner Restaurant,Food,465.31,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-05-20,Shared Cab to Exam Center,Travel,61.31,Expense,UPI,Student,Synthetic student commute/travel
+2026-05-20,Mini Data Cleanup Freelance Gig,Freelance Income,4268.27,Income,UPI,Student,Synthetic campus/online project
+2026-05-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-05-20,Online Grocery Delivery,Groceries,780.27,Expense,UPI,Working Professional,Synthetic household groceries
+2026-05-21,Dairy & Bakery Refill,Groceries,859.7,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-05-22,Online Food Delivery Order,Food,256.42,Expense,UPI,Student,Synthetic daily student meal
+2026-05-22,Casual T-Shirt & Jeans,Shopping,984.46,Expense,Debit Card,Student,Synthetic student shopping
+2026-05-23,Shared Cab to Exam Center,Travel,97.03,Expense,UPI,Student,Synthetic student commute/travel
+2026-05-24,Campus Tea & Snacks,Food,275.64,Expense,Cash,Student,Synthetic daily student meal
+2026-05-24,Weekend Dinner Restaurant,Food,1326.65,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-05-24,Juice Center & Cold Coffee,Food,552.82,Expense,Debit Card,Student,Synthetic daily student meal
+2026-05-24,Workwear / Formal Apparel,Shopping,1033.35,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-05-24,Concert / Live Event,Entertainment,629.32,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-05-25,Bakery & Breakfast Roll,Food,123.03,Expense,UPI,Student,Synthetic daily student meal
+2026-05-26,Weekend Pizza with Friends,Food,224.05,Expense,UPI,Student,Synthetic daily student meal
+2026-05-26,Electronics Accessory,Shopping,1881.09,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-05-26,Campus Tea & Snacks,Food,235.55,Expense,UPI,Student,Synthetic daily student meal
+2026-05-26,Bakery & Breakfast Roll,Food,197.28,Expense,Cash,Student,Synthetic daily student meal
+2026-05-27,Mess / Tiffin Meal,Food,244.51,Expense,UPI,Student,Synthetic daily student meal
+2026-05-27,Fresh Fruits & Vegetables,Groceries,1584.7,Expense,UPI,Working Professional,Synthetic household groceries
+2026-05-27,Petrol / Fuel Refill,Transport,368.19,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-05-28,Pharmacy Prescription,Healthcare,1344.03,Expense,Credit Card,Working Professional,Synthetic healthcare visit
+2026-05-28,Online Dinner Delivery,Food,221.84,Expense,Debit Card,Working Professional,Synthetic dining out / work meals
+2026-05-28,Weekend Pizza with Friends,Food,77.36,Expense,UPI,Student,Synthetic daily student meal
+2026-05-28,Petrol / Fuel Refill,Transport,273.16,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-06-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-06-01,Juice Center & Cold Coffee,Food,239.61,Expense,Cash,Student,Synthetic daily student meal
+2026-06-01,Supermarket Monthly Staples,Groceries,1650.21,Expense,UPI,Working Professional,Synthetic household groceries
+2026-06-02,Monthly Pocket Money Allowance,Pocket Money,8285.76,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-06-02,Online Dinner Delivery,Food,273.06,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-06-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-06-04,Campus Tea & Snacks,Food,217.9,Expense,UPI,Student,Synthetic daily student meal
+2026-06-04,Coffee Shop & Work Snacks,Food,412.32,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-06-05,Office Lunch Bowl,Food,313.44,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-06-05,Prepaid Mobile Data Recharge,Mobile Recharge,399.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-06-05,Campus Tea & Snacks,Food,74.64,Expense,Debit Card,Student,Synthetic daily student meal
+2026-06-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-06-07,Cab Ride from Airport / Station,Transport,513.22,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-06-08,Electricity Utility Bill,Utilities,3036.27,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-06-08,Campus Tea & Snacks,Food,197.83,Expense,Cash,Student,Synthetic daily student meal
+2026-06-08,Home Organizer & Kitchen Items,Shopping,1997.7,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-06-08,Local Bus / Metro Pass,Travel,63.29,Expense,UPI,Student,Synthetic student commute/travel
+2026-06-08,Office Metro Card Recharge,Transport,411.43,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-06-09,Movie Multiplex Tickets,Entertainment,1396.78,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-06-09,Shared Cab to Exam Center,Travel,193.58,Expense,UPI,Student,Synthetic student commute/travel
+2026-06-10,Petrol / Fuel Refill,Transport,436.46,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-06-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-06-10,Auto Rickshaw to Campus,Travel,67.78,Expense,UPI,Student,Synthetic student commute/travel
+2026-06-11,Online Grocery Delivery,Groceries,998.09,Expense,UPI,Working Professional,Synthetic household groceries
+2026-06-11,Weekend Pizza with Friends,Food,158.35,Expense,UPI,Student,Synthetic daily student meal
+2026-06-12,Petrol / Fuel Refill,Transport,1156.1,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-06-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-06-12,App Cab Ride to Office,Transport,272.31,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-06-13,Online Dinner Delivery,Food,1420.26,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-06-13,Casual T-Shirt & Jeans,Shopping,1187.9,Expense,Debit Card,Student,Synthetic student shopping
+2026-06-13,Weekend Cafe Hangout,Entertainment,182.77,Expense,UPI,Student,Synthetic campus entertainment
+2026-06-14,Bowling / Arcade Outing,Entertainment,409.47,Expense,UPI,Student,Synthetic campus entertainment
+2026-06-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-06-14,Petrol / Fuel Refill,Transport,1514.03,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-06-15,Fresh Fruits & Vegetables,Groceries,1556.52,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-06-15,Petrol / Fuel Refill,Transport,1222.04,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-06-15,Earphones / USB Drive,Shopping,700.95,Expense,UPI,Student,Synthetic student shopping
+2026-06-16,Campus Tea & Snacks,Food,145.93,Expense,UPI,Student,Synthetic daily student meal
+2026-06-16,Appliance Service & AC Repair,Utilities,9200.0,Expense,Credit Card,Working Professional,Synthetic high-expense outlier for IQR demo
+2026-06-17,Juice Center & Cold Coffee,Food,159.91,Expense,Cash,Student,Synthetic daily student meal
+2026-06-17,Online Grocery Delivery,Groceries,868.55,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-06-18,Weekend Dinner Restaurant,Food,437.65,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-06-18,Train Ticket Home Visit,Travel,165.15,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-06-18,Cloud Storage Plan (100 GB),Subscriptions,130.0,Expense,Debit Card,Student,Synthetic recurring cloud backup
+2026-06-18,Notebooks & Lab Records,Stationery,211.33,Expense,UPI,Student,Synthetic study material
+2026-06-20,Juice Center & Cold Coffee,Food,340.67,Expense,Debit Card,Student,Synthetic daily student meal
+2026-06-20,College Canteen Lunch,Food,525.91,Expense,UPI,Student,Synthetic daily student meal
+2026-06-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-06-21,Bakery & Breakfast Roll,Food,427.24,Expense,UPI,Student,Synthetic daily student meal
+2026-06-22,Online Food Delivery Order,Food,86.11,Expense,UPI,Student,Synthetic daily student meal
+2026-06-23,Project Printing & Binding,Stationery,586.24,Expense,UPI,Student,Synthetic study material
+2026-06-24,Shared Cab to Exam Center,Travel,203.04,Expense,UPI,Student,Synthetic student commute/travel
+2026-06-24,Shared Cab to Exam Center,Travel,156.09,Expense,Cash,Student,Synthetic student commute/travel
+2026-06-25,Weekend Cafe Hangout,Entertainment,581.12,Expense,Cash,Student,Synthetic campus entertainment
+2026-06-25,Analytics Freelance Consulting,Freelance Income,10194.9,Income,Bank Transfer,Working Professional,Synthetic freelance income
+2026-06-27,Electronics Accessory,Shopping,2425.98,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-07-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-07-01,Weekend Cafe Hangout,Entertainment,566.5,Expense,UPI,Student,Synthetic campus entertainment
+2026-07-01,Auto Rickshaw to Campus,Travel,87.89,Expense,UPI,Student,Synthetic student commute/travel
+2026-07-02,Monthly Pocket Money Allowance,Pocket Money,7985.64,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-07-02,Petrol / Fuel Refill,Transport,1460.03,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-07-02,Mess / Tiffin Meal,Food,259.98,Expense,UPI,Student,Synthetic daily student meal
+2026-07-03,Bakery & Breakfast Roll,Food,218.43,Expense,UPI,Student,Synthetic daily student meal
+2026-07-03,Project Printing & Binding,Stationery,187.25,Expense,Cash,Student,Synthetic study material
+2026-07-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-07-03,Home Organizer & Kitchen Items,Shopping,1646.65,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-07-04,Cab Ride from Airport / Station,Transport,512.17,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-07-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-07-05,Prepaid Mobile Data Recharge,Mobile Recharge,399.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-07-06,Workwear / Formal Apparel,Shopping,2304.4,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-07-06,Semester Odd Tuition & Exam Fee,College Fees,14000.0,Expense,Net Banking,Student,Synthetic university semester fee
+2026-07-07,Supermarket Monthly Staples,Groceries,1588.48,Expense,UPI,Working Professional,Synthetic household groceries
+2026-07-07,Shared Cab to Exam Center,Travel,73.87,Expense,Cash,Student,Synthetic student commute/travel
+2026-07-08,Electricity Utility Bill,Utilities,1800.13,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-07-08,Team Lunch Outing,Food,236.24,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-07-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-07-10,App Cab Ride to Office,Transport,188.89,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-07-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,4666.57,Income,UPI,Student,Synthetic part-time student earnings
+2026-07-11,Weekend Dinner Restaurant,Food,1404.03,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-07-11,Mess / Tiffin Meal,Food,296.2,Expense,UPI,Student,Synthetic daily student meal
+2026-07-12,Pharmacy & General Consultation,Healthcare,631.35,Expense,UPI,Student,Synthetic medical expense
+2026-07-12,Weekend Dinner Restaurant,Food,1393.97,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-07-12,Dental Checkup,Healthcare,963.31,Expense,Credit Card,Working Professional,Synthetic healthcare visit
+2026-07-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-07-12,Petrol / Fuel Refill,Transport,485.17,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-07-12,Petrol / Fuel Refill,Transport,505.46,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-07-13,Movie Multiplex Tickets,Entertainment,1051.62,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-07-13,Juice Center & Cold Coffee,Food,122.87,Expense,UPI,Student,Synthetic daily student meal
+2026-07-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-07-14,Online Grocery Delivery,Groceries,1797.26,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-07-18,Weekend Pizza with Friends,Food,229.71,Expense,UPI,Student,Synthetic daily student meal
+2026-07-18,Online Grocery Delivery,Groceries,791.69,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-07-19,Casual T-Shirt & Jeans,Shopping,1152.34,Expense,UPI,Student,Synthetic student shopping
+2026-07-19,Intercity Train Ticket,Travel,898.83,Expense,UPI,Student,Synthetic student commute/travel
+2026-07-19,"Pens, Highlighters & Folders",Stationery,381.79,Expense,Cash,Student,Synthetic study material
+2026-07-20,Local Bus / Metro Pass,Travel,82.69,Expense,Cash,Student,Synthetic student commute/travel
+2026-07-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-07-21,App Cab Ride to Office,Transport,457.12,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-07-22,College Fest Event Pass,Entertainment,212.41,Expense,UPI,Student,Synthetic campus entertainment
+2026-07-22,Supermarket Monthly Staples,Groceries,1845.79,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-07-22,Bakery & Breakfast Roll,Food,75.15,Expense,UPI,Student,Synthetic daily student meal
+2026-07-24,Coffee Shop & Work Snacks,Food,486.25,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-07-27,College Canteen Lunch,Food,85.56,Expense,Cash,Student,Synthetic daily student meal
+2026-07-27,App Cab Ride to Office,Transport,418.1,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-07-27,Online Dinner Delivery,Food,574.58,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-07-27,Weekend Sports Turf,Entertainment,1381.64,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-07-27,Campus Tea & Snacks,Food,158.8,Expense,Debit Card,Student,Synthetic daily student meal
+2026-07-28,College Canteen Lunch,Food,157.72,Expense,UPI,Student,Synthetic daily student meal
+2026-08-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-08-02,Fresh Fruits & Vegetables,Groceries,1202.84,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-08-02,Petrol / Fuel Refill,Transport,1402.81,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-08-02,Online Retail Order,Shopping,2015.24,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-08-02,Monthly Pocket Money Allowance,Pocket Money,8328.71,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-08-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-08-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-08-05,Online Dinner Delivery,Food,518.88,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-08-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-08-05,Supermarket Monthly Staples,Groceries,1864.42,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-08-07,Petrol / Fuel Refill,Transport,472.69,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-08-07,Reference Book Purchase,Stationery,198.91,Expense,UPI,Student,Synthetic study material
+2026-08-07,Petrol / Fuel Refill,Transport,1613.44,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-08-08,Electricity Utility Bill,Utilities,1406.5,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-08-09,Online Food Delivery Order,Food,342.52,Expense,UPI,Student,Synthetic daily student meal
+2026-08-09,Reference Book Purchase,Stationery,285.93,Expense,UPI,Student,Synthetic study material
+2026-08-09,Online Food Delivery Order,Food,420.08,Expense,Debit Card,Student,Synthetic daily student meal
+2026-08-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,5621.93,Income,UPI,Student,Synthetic part-time student earnings
+2026-08-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-08-10,Train Ticket Home Visit,Travel,169.14,Expense,UPI,Student,Synthetic student commute/travel
+2026-08-10,Bowling / Arcade Outing,Entertainment,349.61,Expense,UPI,Student,Synthetic campus entertainment
+2026-08-11,Campus Tea & Snacks,Food,104.55,Expense,UPI,Student,Synthetic daily student meal
+2026-08-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-08-13,Coffee Shop & Work Snacks,Food,381.69,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-08-13,Dairy & Bakery Refill,Groceries,1077.41,Expense,UPI,Working Professional,Synthetic household groceries
+2026-08-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-08-14,Online Food Delivery Order,Food,226.89,Expense,UPI,Student,Synthetic daily student meal
+2026-08-15,Office Lunch Bowl,Food,1427.44,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-08-15,Weekend Pizza with Friends,Food,307.79,Expense,UPI,Student,Synthetic daily student meal
+2026-08-15,Weekend Dinner Restaurant,Food,994.53,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-08-15,Weekend Dinner Restaurant,Food,790.19,Expense,Debit Card,Working Professional,Synthetic dining out / work meals
+2026-08-15,Merit Scholarship Credit,Scholarship,10000.0,Income,Bank Transfer,Student,Synthetic semester scholarship
+2026-08-18,Cloud Storage Plan (100 GB),Subscriptions,130.0,Expense,Debit Card,Student,Synthetic recurring cloud backup
+2026-08-18,Auto Rickshaw to Campus,Travel,122.06,Expense,Cash,Student,Synthetic student commute/travel
+2026-08-19,Fresh Fruits & Vegetables,Groceries,1329.25,Expense,UPI,Working Professional,Synthetic household groceries
+2026-08-19,Online Data Analytics Certification,Education,3432.4,Expense,Credit Card,Working Professional,Synthetic upskilling investment
+2026-08-20,Fresh Fruits & Vegetables,Groceries,768.07,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-08-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-08-21,Cab Ride from Airport / Station,Transport,241.73,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-08-21,Workwear / Formal Apparel,Shopping,2849.5,Expense,UPI,Working Professional,Synthetic lifestyle shopping
+2026-08-22,Office Metro Card Recharge,Transport,204.3,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-08-22,College Canteen Lunch,Food,356.44,Expense,UPI,Student,Synthetic daily student meal
+2026-08-23,Bowling / Arcade Outing,Entertainment,308.93,Expense,Cash,Student,Synthetic campus entertainment
+2026-08-24,Train Ticket Home Visit,Travel,125.21,Expense,UPI,Student,Synthetic student commute/travel
+2026-08-24,Earphones / USB Drive,Shopping,565.79,Expense,UPI,Student,Synthetic student shopping
+2026-08-24,Concert / Live Event,Entertainment,533.65,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-08-24,Bakery & Breakfast Roll,Food,169.13,Expense,UPI,Student,Synthetic daily student meal
+2026-08-25,College Fest Event Pass,Entertainment,640.84,Expense,Cash,Student,Synthetic campus entertainment
+2026-08-26,Local Bus / Metro Pass,Travel,135.99,Expense,UPI,Student,Synthetic student commute/travel
+2026-08-26,Juice Center & Cold Coffee,Food,244.73,Expense,UPI,Student,Synthetic daily student meal
+2026-08-27,Office Metro Card Recharge,Transport,286.6,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-08-28,College Canteen Lunch,Food,116.64,Expense,UPI,Student,Synthetic daily student meal
+2026-09-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-09-02,Bakery & Breakfast Roll,Food,185.83,Expense,UPI,Student,Synthetic daily student meal
+2026-09-02,Monthly Pocket Money Allowance,Pocket Money,8053.36,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-09-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-09-03,Auto Rickshaw to Campus,Travel,98.67,Expense,UPI,Student,Synthetic student commute/travel
+2026-09-03,Bakery & Breakfast Roll,Food,179.63,Expense,UPI,Student,Synthetic daily student meal
+2026-09-03,Weekend Sports Turf,Entertainment,884.44,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-09-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-09-05,Mess / Tiffin Meal,Food,512.01,Expense,UPI,Student,Synthetic daily student meal
+2026-09-05,Prepaid Mobile Data Recharge,Mobile Recharge,299.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-09-06,Mess / Tiffin Meal,Food,567.58,Expense,Debit Card,Student,Synthetic daily student meal
+2026-09-08,Electricity Utility Bill,Utilities,1632.51,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-09-08,Juice Center & Cold Coffee,Food,92.51,Expense,UPI,Student,Synthetic daily student meal
+2026-09-09,Auto Rickshaw to Campus,Travel,168.42,Expense,UPI,Student,Synthetic student commute/travel
+2026-09-10,Train Ticket Home Visit,Travel,60.39,Expense,Cash,Student,Synthetic student commute/travel
+2026-09-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,5592.25,Income,UPI,Student,Synthetic part-time student earnings
+2026-09-10,Weekend Cafe Hangout,Entertainment,238.45,Expense,UPI,Student,Synthetic campus entertainment
+2026-09-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-09-11,Online Dinner Delivery,Food,562.99,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-09-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-09-12,Online Retail Order,Shopping,1027.64,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-09-13,Team Lunch Outing,Food,1473.52,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-09-13,Weekend Pizza with Friends,Food,382.19,Expense,UPI,Student,Synthetic daily student meal
+2026-09-14,Shared Cab to Exam Center,Travel,80.83,Expense,Cash,Student,Synthetic student commute/travel
+2026-09-14,Dairy & Bakery Refill,Groceries,1739.64,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-09-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-09-15,Online Retail Order,Shopping,1876.02,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-09-16,College Canteen Lunch,Food,91.68,Expense,UPI,Student,Synthetic daily student meal
+2026-09-16,Petrol / Fuel Refill,Transport,394.19,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-09-16,Weekend Cafe Hangout,Entertainment,217.81,Expense,UPI,Student,Synthetic campus entertainment
+2026-09-16,Analytics Freelance Consulting,Freelance Income,11049.91,Income,Bank Transfer,Working Professional,Synthetic freelance income
+2026-09-18,Fresh Fruits & Vegetables,Groceries,1008.47,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-09-18,App Cab Ride to Office,Transport,377.83,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-09-19,Laptop Screen Repair (Unexpected),Shopping,6850.0,Expense,Debit Card,Student,Synthetic high-expense event for IQR outlier detection
+2026-09-19,Mess / Tiffin Meal,Food,576.41,Expense,UPI,Student,Synthetic daily student meal
+2026-09-19,Weekend Pizza with Friends,Food,322.36,Expense,UPI,Student,Synthetic daily student meal
+2026-09-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-09-20,App Cab Ride to Office,Transport,301.99,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-09-20,Campus Tea & Snacks,Food,504.67,Expense,Cash,Student,Synthetic daily student meal
+2026-09-21,Project Printing & Binding,Stationery,719.55,Expense,Cash,Student,Synthetic study material
+2026-09-21,Weekend Dinner Restaurant,Food,256.7,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-09-21,Fresh Fruits & Vegetables,Groceries,1689.25,Expense,UPI,Working Professional,Synthetic household groceries
+2026-09-22,Office Lunch Bowl,Food,476.27,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-09-22,Petrol / Fuel Refill,Transport,1659.0,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-09-22,Petrol / Fuel Refill,Transport,1395.11,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-09-23,Weekend Cafe Hangout,Entertainment,623.06,Expense,UPI,Student,Synthetic campus entertainment
+2026-09-24,Online Dinner Delivery,Food,349.18,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-09-24,Supermarket Monthly Staples,Groceries,980.21,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-09-26,Backpack / Footwear Purchase,Shopping,437.85,Expense,Debit Card,Student,Synthetic student shopping
+2026-09-27,Pharmacy Prescription,Healthcare,1155.4,Expense,UPI,Working Professional,Synthetic healthcare visit
+2026-09-27,Team Lunch Outing,Food,1008.89,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-09-28,College Canteen Lunch,Food,213.03,Expense,Cash,Student,Synthetic daily student meal
+2026-09-28,Petrol / Fuel Refill,Transport,1410.26,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-10-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-10-01,Office Metro Card Recharge,Transport,344.75,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-10-01,Home Organizer & Kitchen Items,Shopping,4737.42,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-10-01,Shared Cab to Exam Center,Travel,139.91,Expense,UPI,Student,Synthetic student commute/travel
+2026-10-02,Monthly Pocket Money Allowance,Pocket Money,7932.03,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-10-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-10-03,Bakery & Breakfast Roll,Food,302.41,Expense,Cash,Student,Synthetic daily student meal
+2026-10-03,Online Accessories Order,Shopping,2394.05,Expense,Credit Card,Student,Synthetic student shopping
+2026-10-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-10-05,Coffee Shop & Work Snacks,Food,400.21,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-10-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-10-06,Bakery & Breakfast Roll,Food,132.66,Expense,UPI,Student,Synthetic daily student meal
+2026-10-07,Office Lunch Bowl,Food,504.19,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-10-08,Petrol / Fuel Refill,Transport,257.87,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-10-08,Electricity Utility Bill,Utilities,1205.19,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-10-09,Online Grocery Delivery,Groceries,955.95,Expense,UPI,Working Professional,Synthetic household groceries
+2026-10-09,Auto Rickshaw to Campus,Travel,63.52,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-10-09,Online Food Delivery Order,Food,104.48,Expense,UPI,Student,Synthetic daily student meal
+2026-10-10,Online Retail Order,Shopping,5151.05,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-10-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-10-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,4466.96,Income,UPI,Student,Synthetic part-time student earnings
+2026-10-11,Coffee Shop & Work Snacks,Food,1157.69,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-10-11,Local Bus / Metro Pass,Travel,106.9,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-10-11,Cab Ride from Airport / Station,Transport,464.41,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-10-12,Weekend Sports Turf,Entertainment,893.32,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-10-12,Petrol / Fuel Refill,Transport,348.17,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-10-12,App Cab Ride to Office,Transport,313.96,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-10-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-10-13,Petrol / Fuel Refill,Transport,435.51,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-10-14,Bakery & Breakfast Roll,Food,133.33,Expense,UPI,Student,Synthetic daily student meal
+2026-10-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-10-15,Office Lunch Bowl,Food,406.58,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-10-15,Casual T-Shirt & Jeans,Shopping,3043.27,Expense,Debit Card,Student,Synthetic student shopping
+2026-10-16,College Fest Event Pass,Entertainment,419.17,Expense,UPI,Student,Synthetic campus entertainment
+2026-10-18,Cloud Storage Plan (100 GB),Subscriptions,130.0,Expense,Debit Card,Student,Synthetic recurring cloud backup
+2026-10-18,Team Lunch Outing,Food,884.89,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-10-19,College Canteen Lunch,Food,181.55,Expense,Debit Card,Student,Synthetic daily student meal
+2026-10-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-10-20,Team Lunch Outing,Food,357.18,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-10-20,Movie Multiplex Tickets,Entertainment,1121.91,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-10-20,Project Printing & Binding,Stationery,588.46,Expense,UPI,Student,Synthetic study material
+2026-10-21,Supermarket Monthly Staples,Groceries,1542.41,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-10-22,Juice Center & Cold Coffee,Food,249.59,Expense,Cash,Student,Synthetic daily student meal
+2026-10-22,Online Food Delivery Order,Food,226.07,Expense,UPI,Student,Synthetic daily student meal
+2026-10-22,Office Lunch Bowl,Food,330.69,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-10-22,Festive Flight & Family Shopping,Shopping,18500.0,Expense,Credit Card,Working Professional,Synthetic festive spike outlier for IQR demo
+2026-10-22,Supermarket Monthly Staples,Groceries,833.41,Expense,UPI,Working Professional,Synthetic household groceries
+2026-10-23,"Pens, Highlighters & Folders",Stationery,200.14,Expense,Cash,Student,Synthetic study material
+2026-10-25,Online Food Delivery Order,Food,283.07,Expense,UPI,Student,Synthetic daily student meal
+2026-10-25,Intercity Train Ticket,Travel,939.42,Expense,UPI,Student,Synthetic student commute/travel
+2026-10-25,Dairy & Bakery Refill,Groceries,872.73,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-10-27,College Canteen Lunch,Food,163.43,Expense,UPI,Student,Synthetic daily student meal
+2026-10-27,Pharmacy & General Consultation,Healthcare,539.5,Expense,UPI,Student,Synthetic medical expense
+2026-10-28,Home Organizer & Kitchen Items,Shopping,3303.38,Expense,UPI,Working Professional,Synthetic lifestyle shopping
+2026-11-01,Casual T-Shirt & Jeans,Shopping,2649.2,Expense,UPI,Student,Synthetic student shopping
+2026-11-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-11-02,Petrol / Fuel Refill,Transport,1513.43,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-11-02,Monthly Pocket Money Allowance,Pocket Money,7972.22,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-11-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-11-05,Intercity Train Ticket,Travel,1346.75,Expense,UPI,Student,Synthetic student commute/travel
+2026-11-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-11-05,Supermarket Monthly Staples,Groceries,934.04,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-11-05,Prepaid Mobile Data Recharge,Mobile Recharge,399.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-11-06,Online Retail Order,Shopping,3125.02,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-11-08,Electricity Utility Bill,Utilities,1349.69,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-11-08,Office Metro Card Recharge,Transport,248.87,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-11-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-11-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,4870.36,Income,UPI,Student,Synthetic part-time student earnings
+2026-11-11,Online Dinner Delivery,Food,382.4,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-11-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-11-12,Backpack / Footwear Purchase,Shopping,1501.01,Expense,UPI,Student,Synthetic student shopping
+2026-11-13,Concert / Live Event,Entertainment,726.27,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-11-13,Mess / Tiffin Meal,Food,156.52,Expense,Cash,Student,Synthetic daily student meal
+2026-11-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-11-14,Mini Data Cleanup Freelance Gig,Freelance Income,3267.17,Income,UPI,Student,Synthetic campus/online project
+2026-11-15,Petrol / Fuel Refill,Transport,1206.72,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-11-16,Coffee Shop & Work Snacks,Food,418.14,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-11-16,Petrol / Fuel Refill,Transport,368.38,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-11-16,Online Food Delivery Order,Food,135.57,Expense,Cash,Student,Synthetic daily student meal
+2026-11-17,Shared Cab to Exam Center,Travel,127.65,Expense,UPI,Student,Synthetic student commute/travel
+2026-11-17,Weekend Cafe Hangout,Entertainment,445.99,Expense,Cash,Student,Synthetic campus entertainment
+2026-11-17,Analytics Freelance Consulting,Freelance Income,7164.53,Income,Bank Transfer,Working Professional,Synthetic freelance income
+2026-11-17,Team Lunch Outing,Food,296.86,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-11-19,Train Ticket Home Visit,Travel,75.83,Expense,Cash,Student,Synthetic student commute/travel
+2026-11-19,Online Grocery Delivery,Groceries,1495.29,Expense,UPI,Working Professional,Synthetic household groceries
+2026-11-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-11-20,Shared Cab to Exam Center,Travel,98.73,Expense,UPI,Student,Synthetic student commute/travel
+2026-11-20,Coffee Shop & Work Snacks,Food,373.67,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-11-21,Fresh Fruits & Vegetables,Groceries,883.86,Expense,Debit Card,Working Professional,Synthetic household groceries
+2026-11-21,App Cab Ride to Office,Transport,249.92,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-11-22,Reference Book Purchase,Stationery,778.3,Expense,Cash,Student,Synthetic study material
+2026-11-22,Campus Tea & Snacks,Food,396.27,Expense,UPI,Student,Synthetic daily student meal
+2026-11-22,Bakery & Breakfast Roll,Food,505.26,Expense,Debit Card,Student,Synthetic daily student meal
+2026-11-22,App Cab Ride to Office,Transport,234.32,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-11-23,Weekend Pizza with Friends,Food,115.37,Expense,UPI,Student,Synthetic daily student meal
+2026-11-23,Weekend Pizza with Friends,Food,243.55,Expense,UPI,Student,Synthetic daily student meal
+2026-11-23,Dental Checkup,Healthcare,2380.15,Expense,Credit Card,Working Professional,Synthetic healthcare visit
+2026-11-24,Juice Center & Cold Coffee,Food,237.07,Expense,UPI,Student,Synthetic daily student meal
+2026-11-24,Online Food Delivery Order,Food,126.73,Expense,UPI,Student,Synthetic daily student meal
+2026-11-25,Weekend Pizza with Friends,Food,220.1,Expense,UPI,Student,Synthetic daily student meal
+2026-11-25,Mess / Tiffin Meal,Food,148.05,Expense,Cash,Student,Synthetic daily student meal
+2026-11-25,Casual T-Shirt & Jeans,Shopping,3161.01,Expense,UPI,Student,Synthetic student shopping
+2026-11-25,Dairy & Bakery Refill,Groceries,1352.78,Expense,UPI,Working Professional,Synthetic household groceries
+2026-11-25,Online Retail Order,Shopping,3941.11,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-11-26,Juice Center & Cold Coffee,Food,166.47,Expense,UPI,Student,Synthetic daily student meal
+2026-11-27,Online Retail Order,Shopping,3240.99,Expense,Credit Card,Working Professional,Synthetic lifestyle shopping
+2026-11-27,Movie Multiplex Tickets,Entertainment,862.7,Expense,Credit Card,Working Professional,Synthetic leisure activity
+2026-11-28,Shared Cab to Exam Center,Travel,195.64,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-11-28,Office Lunch Bowl,Food,1382.68,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-11-28,Notebooks & Lab Records,Stationery,527.52,Expense,UPI,Student,Synthetic study material
+2026-12-01,Weekend Dinner Restaurant,Food,483.62,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-12-01,Weekend Pizza with Friends,Food,240.79,Expense,Cash,Student,Synthetic daily student meal
+2026-12-01,Monthly Net Salary Credit,Salary,63000.0,Income,Bank Transfer,Working Professional,Synthetic monthly salary
+2026-12-02,Monthly Pocket Money Allowance,Pocket Money,7669.98,Income,Bank Transfer,Student,Synthetic monthly family allowance
+2026-12-03,1BHK Apartment Monthly Rent,Rent,16500.0,Expense,Bank Transfer,Working Professional,Synthetic recurring rent
+2026-12-04,Petrol / Fuel Refill,Transport,1224.61,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-12-05,Team Lunch Outing,Food,1609.7,Expense,Credit Card,Working Professional,Synthetic dining out / work meals
+2026-12-05,Prepaid Mobile Data Recharge,Mobile Recharge,349.0,Expense,UPI,Student,Synthetic recurring mobile plan
+2026-12-05,Home Fiber Broadband Bill,Utilities,943.0,Expense,Net Banking,Working Professional,Synthetic recurring internet bill
+2026-12-06,Online Dinner Delivery,Food,983.14,Expense,Debit Card,Working Professional,Synthetic dining out / work meals
+2026-12-06,Workwear / Formal Apparel,Shopping,2468.16,Expense,UPI,Working Professional,Synthetic lifestyle shopping
+2026-12-06,Weekend Dinner Restaurant,Food,1195.27,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-12-06,Online Grocery Delivery,Groceries,1231.25,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-12-07,Project Printing & Binding,Stationery,639.1,Expense,Cash,Student,Synthetic study material
+2026-12-07,Juice Center & Cold Coffee,Food,259.88,Expense,UPI,Student,Synthetic daily student meal
+2026-12-08,Mess / Tiffin Meal,Food,142.46,Expense,UPI,Student,Synthetic daily student meal
+2026-12-08,Electricity Utility Bill,Utilities,1761.41,Expense,UPI,Working Professional,Synthetic monthly electricity bill
+2026-12-09,Online Accessories Order,Shopping,894.93,Expense,UPI,Student,Synthetic student shopping
+2026-12-09,Juice Center & Cold Coffee,Food,71.54,Expense,UPI,Student,Synthetic daily student meal
+2026-12-10,Monthly Mutual Fund SIP Transfer,Savings,12000.0,Expense,Bank Transfer,Working Professional,Synthetic allocated savings/SIP transfer
+2026-12-10,Supermarket Monthly Staples,Groceries,1407.14,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-12-10,Petrol / Fuel Refill,Transport,1669.9,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-12-10,Weekend Tutoring / Lab Assistant Stipend,Part-time Income,3736.91,Income,UPI,Student,Synthetic part-time student earnings
+2026-12-10,Train Ticket Home Visit,Travel,69.87,Expense,Cash,Student,Synthetic student commute/travel
+2026-12-11,Supermarket Monthly Staples,Groceries,946.09,Expense,Credit Card,Working Professional,Synthetic household groceries
+2026-12-11,Office Lunch Bowl,Food,285.1,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-12-12,Mess / Tiffin Meal,Food,575.55,Expense,UPI,Student,Synthetic daily student meal
+2026-12-12,Spotify Student Subscription,Subscriptions,59.0,Expense,UPI,Student,Synthetic recurring music plan
+2026-12-14,Weekend Pizza with Friends,Food,201.16,Expense,Cash,Student,Synthetic daily student meal
+2026-12-14,Netflix & Music Bundle,Subscriptions,649.0,Expense,Credit Card,Working Professional,Synthetic recurring OTT subscription
+2026-12-15,Weekend Sports Turf,Entertainment,1335.75,Expense,UPI,Working Professional,Synthetic leisure activity
+2026-12-15,Weekend Pizza with Friends,Food,191.2,Expense,UPI,Student,Synthetic daily student meal
+2026-12-15,Petrol / Fuel Refill,Transport,1292.44,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-12-15,Local Bus / Metro Pass,Travel,105.97,Expense,UPI,Student,Synthetic student commute/travel
+2026-12-16,Backpack / Footwear Purchase,Shopping,1179.95,Expense,Debit Card,Student,Synthetic student shopping
+2026-12-18,Cloud Storage Plan (100 GB),Subscriptions,130.0,Expense,Debit Card,Student,Synthetic recurring cloud backup
+2026-12-19,Petrol / Fuel Refill,Transport,436.57,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-12-20,Cloud & Productivity Suite,Subscriptions,499.0,Expense,Credit Card,Working Professional,Synthetic recurring software subscription
+2026-12-20,Petrol / Fuel Refill,Transport,338.75,Expense,Credit Card,Working Professional,Synthetic daily office commute
+2026-12-21,Local Bus / Metro Pass,Travel,193.33,Expense,Debit Card,Student,Synthetic student commute/travel
+2026-12-22,Petrol / Fuel Refill,Transport,1158.23,Expense,Debit Card,Working Professional,Synthetic daily office commute
+2026-12-22,Online Food Delivery Order,Food,115.76,Expense,UPI,Student,Synthetic daily student meal
+2026-12-22,College Canteen Lunch,Food,173.85,Expense,UPI,Student,Synthetic daily student meal
+2026-12-23,Fresh Fruits & Vegetables,Groceries,1766.78,Expense,UPI,Working Professional,Synthetic household groceries
+2026-12-23,Petrol / Fuel Refill,Transport,492.12,Expense,UPI,Working Professional,Synthetic daily office commute
+2026-12-23,Juice Center & Cold Coffee,Food,126.09,Expense,UPI,Student,Synthetic daily student meal
+2026-12-24,Online Food Delivery Order,Food,254.98,Expense,Cash,Student,Synthetic daily student meal
+2026-12-25,Intercity Train Ticket,Travel,850.5,Expense,Cash,Student,Synthetic student commute/travel
+2026-12-25,Bowling / Arcade Outing,Entertainment,584.27,Expense,UPI,Student,Synthetic campus entertainment
+2026-12-26,Cinema Movie Ticket,Entertainment,400.12,Expense,UPI,Student,Synthetic campus entertainment
+2026-12-26,Train Ticket Home Visit,Travel,92.97,Expense,UPI,Student,Synthetic student commute/travel
+2026-12-27,Electronics Accessory,Shopping,2782.76,Expense,Debit Card,Working Professional,Synthetic lifestyle shopping
+2026-12-27,Office Lunch Bowl,Food,939.66,Expense,UPI,Working Professional,Synthetic dining out / work meals
+2026-12-27,Quarterly Performance Bonus,Bonus / Reimbursement,12931.91,Income,Bank Transfer,Working Professional,Synthetic corporate bonus
+2026-12-28,Online Dinner Delivery,Food,460.02,Expense,Credit Card,Working Professional,Synthetic dining out / work meals

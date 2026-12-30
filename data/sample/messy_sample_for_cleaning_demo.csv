@@ -1,0 +1,11 @@
+date,description,category,amount,transaction_type,payment_method,financial_stage,notes
+12/01/2026,  swiggy dinner order  ,swiggy,450.50,expense,gpay,Student,Mixed case & synonym
+12/01/2026,  swiggy dinner order  ,swiggy,450.50,expense,gpay,Student,Exact duplicate
+2026-01-14,Metro Card Topup,metro,₹500,Expense,PhonePe,Student,Currency symbol in amount
+2026/01/18,,movies,320,EXPENSE,paytm,Student,Missing description
+not-a-date,Corrupted Date Row,Food,199,Expense,UPI,Student,Invalid date
+2026-01-20,Negative Refund Mistake,Shopping,-750,Expense,Debit Card,Student,Negative amount
+2026-01-22,Part-time Lab Help,stipend,3000,income,neft,Student,Income synonym
+2026-01-25,Invalid Type Entry,Food,200,Transfer,Cash,Student,Invalid type
+2026-01-27,Text Amount Error,Stationery,ABC,Expense,Cash,Student,Non-numeric amount
+2026-01-28,Bookstore Purchase,,640,Expense,,Student,Missing category & payment method
